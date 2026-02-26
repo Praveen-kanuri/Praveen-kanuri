@@ -1,45 +1,72 @@
-## Hi there 👋
-
-# Hi, I'm Praveen Kanuri 👋
-
-Senior Machine Learning Engineer | Generative AI - ML Engineer | Agentic AI Systems Architect  
+# Praveen Kanuri
+### Senior Machine Learning Engineer | Generative AI Architect | Agentic Systems Builder
 
 ---
 
-## 🚀 About Me
+I design and productionize large-scale AI systems that move beyond prototypes into resilient, observable, enterprise-grade platforms.
 
-- 🔬 10+ years in Data Science & AI-ML Engineering
-- 🤖 Building Agentic AI systems using LangChain + LangGraph
-- 🧠 Specializing in RAG, LLM Orchestration & AI Ops
-- ☁️ Multi-cloud AI deployment (AWS, Azure, GCP)
-- 🏗 Designing scalable GenAI platforms for enterprise systems
+My focus is on building **agentic AI architectures**, scalable **RAG pipelines**, and cloud-native ML systems that integrate deeply with real-world infrastructure.
 
 ---
 
-## 🛠 Tech Stack
+## 🧠 Engineering Focus
 
-**Languages:** Python, R, SQL  
-**GenAI:** GPT, Claude, Llama, LangChain, LangGraph, RAG
-**Vector DB:** Chroma, FAISS, Pinecone  
-**Cloud:** AWS (Bedrock, SageMaker), Azure, GCP  
-**MLOps:** Docker, Kubernetes, MLflow, CI/CD  
-
----
-
-## 🔥 Current Focus
-
-- Agentic AI architectures
-- Multi-agent orchestration
-- Enterprise RAG systems
-- LLM evaluation frameworks
+- Agentic AI systems (LangGraph, tool orchestration, multi-step planning)
+- Enterprise RAG architectures (hybrid retrieval, reranking, metadata filtering)
+- LLM platform engineering (evaluation frameworks, guardrails, observability)
+- AI Ops & Monitoring agents
+- Scalable microservices for GenAI deployment
+- Multi-cloud AI (AWS Bedrock, Azure AI, GCP Vertex)
 
 ---
 
-## 📫 Connect With Me
+## 🏗 Selected Architecture Themes
+
+- Model-agnostic LLM abstraction layers
+- Multi-agent state machines
+- Retrieval + tool execution pipelines
+- Vector indexing strategies (Chroma, FAISS, Pinecone)
+- Async Python systems with structured logging
+- Dockerized AI services with CI/CD workflows
+
+---
+
+## 🛠 Core Technology Stack
+
+**Languages:**  
+Python (async, OOP, production patterns), SQL  
+
+**LLM & GenAI:**  
+GPT-4, Claude, Llama, LangChain, LangGraph, RAGAS  
+
+**Infra & MLOps:**  
+Docker, Kubernetes, MLflow, GitHub Actions  
+
+**Cloud Platforms:**  
+AWS (Bedrock, SageMaker, EKS)  
+Azure (Azure OpenAI, AKS)  
+GCP (Vertex AI)
+
+---
+
+## 📊 Engineering Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true)
+
+---
+
+## 🔬 Current Work
+
+- Designing agent-based orchestration frameworks  
+- Optimizing RAG latency and retrieval precision  
+- Building evaluation pipelines for enterprise LLM systems  
+- Exploring multi-agent collaboration patterns  
+
+---
+
+## 📫 Contact
 
 - LinkedIn: https://linkedin.com/in/praveen-kanuri
 - Email: praveen.aiscience@gmail.com
-
-## 📈 GitHub Stats
-
-![Praveen's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
